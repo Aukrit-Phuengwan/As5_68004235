@@ -1,0 +1,116 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.hero{
+    width:100%;
+    height:100vh;
+
+    background-image:url("bg4.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    padding:0 10%;
+    position:relative;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:10px 0;
+}
+
+.logo{
+    width:90px;
+    height:auto;
+}
+
+nav ul li{
+    display:inline-block;
+    list-style:none;
+    margin:10px 15px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#1e293b;
+}
+
+.login-btn{
+    text-decoration:none;
+    color:#1e293b;
+    margin-right:15px;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    padding:12px 30px;
+    color:#fff;
+    background-image:linear-gradient(45deg,#3b82f6,#9333ea);
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    background-image:linear-gradient(45deg,#9333ea,#3b82f6);
+}
+
+.content{
+    margin-top:10%;
+    max-width:500px;
+    padding:20px;
+}
+
+.content h1{
+    font-size:60px;
+    color:#0f172a;
+}
+
+.content p{
+    margin:15px 0 25px;
+    color:#334155;
+}
+
+.content .btn{
+    padding:12px 60px;
+}
+
+.Features-img{
+    width:220px;
+    height:auto;
+    position:absolute;
+    bottom:0;
+    right:8%;
+}
+
+.anim{
+    opacity:0;
+    transform:translateY(30px);
+    animation:moveup 0.5s linear forwards;
+}
+
+.content p{
+    animation-delay:0.5s;
+}
+
+.content .btn{
+    animation-delay:1s;
+}
+
+.Features-img.anim{
+    animation-delay:1.5s;
+}
+
+@keyframes moveup{
+    100%{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
